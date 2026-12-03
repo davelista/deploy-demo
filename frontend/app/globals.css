@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f7f7f5;
+  color: #0b0b0c;
+}
+
+main {
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.sottotitolo,
+.stato {
+  color: #55555c;
+}
+
+.errore {
+  color: #b4380f;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  background: #ffffff;
+  border: 1px solid #d9d9d4;
+  border-radius: 8px;
+}
+
+li span {
+  color: #55555c;
+  font-size: 0.9rem;
+}

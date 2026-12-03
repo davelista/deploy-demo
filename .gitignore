@@ -1,0 +1,14 @@
+# segreti: mai su GitHub (i .env.example invece sì)
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+
+# Next.js
+node_modules/
+.next/
+
+# Vercel
+.vercel/
